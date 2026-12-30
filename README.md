@@ -10,11 +10,12 @@ This C++ demo project implements real-time face tracking on Linux. It runs model
 
 ## Resources
 
-- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
-- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com)
-- **Docker Hub:** [KBY-AI Docker images](https://hub.docker.com/u/kbyai)
-- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
-- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
+- 🆔 **ID Document Liveness Detection (Linux):** [Try Here](https://web.kby-ai.com)   <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
+- 🤗 **Hugging Face:** [Visit Here](https://huggingface.co/kby-ai)  
+- 📚 **Products & Resources:** [Browse Here](https://github.com/kby-ai/Product)  
+- 🛟 **Help Center:** [Read Here](https://docs.kby-ai.com)  
+- 💼 **KYC Verification Demo (Android):** [Check It Out](https://github.com/kby-ai/KYC-Verification-Demo-Android)  
+- 🙋‍♀️ **Docker Hub:** [Explore Here](https://hub.docker.com/u/kbyai)  
 
 ## NIST FRTE Evaluation
 
@@ -67,11 +68,11 @@ For example:
 
 To add identity recognition to this project, use the [KBY-AI Face Recognition SDK](https://github.com/kby-ai/Face-Recognition-SDK).
 
-## Contact
+## 📞 Contact Us
 
 To request the SDK, contact the KBY-AI team:
 
-- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
-- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
-- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
-- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
+🧙 **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)</br>
+🧙 **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)</br>
+🧙 **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
+🧙 **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
